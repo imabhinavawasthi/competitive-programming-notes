@@ -1,0 +1,69 @@
+# C++ Compiled Object Files
+*.o
+*.obj
+*.out
+*.exe
+
+# Executables
+*.app
+
+# Debug symbols
+*.dSYM/
+*.su
+*.gch
+*.pch
+*.pdb
+
+# Precompiled headers
+*.gch
+*.pch
+
+# IDE & Editor files
+.vscode/
+.vs/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# CLion / IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+cmake-build-debug/
+cmake-build-release/
+
+# Visual Studio Code
+*.code-workspace
+
+# Build directories
+build/
+dist/
+bin/
+obj/
+
+# CMake
+CMakeLists.txt.user
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Backup files
+*.bak
+*.tmp
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Dependency files
+*.a
+*.lib
+
+# Any custom test input/output files
+input.txt
+output.txt
+
+.vscode
+.cph
